@@ -1,0 +1,11 @@
+streamlit
+opencv-python-headless
+numpy
+pandas
+pillow
+scikit-image
+networkx
+torch
+supervision
+rfdetr
+ensemble-boxes
